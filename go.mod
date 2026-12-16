@@ -1,5 +1,5 @@
 module github.com/justinstimatze/gemotvis
 
-go 1.25.0
+go 1.26.5
 
-require github.com/justinstimatze/gemot v0.9.0 // indirect
+require github.com/justinstimatze/gemot v0.14.0
